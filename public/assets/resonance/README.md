@@ -7,3 +7,5 @@ MMS shared CxO Open Mic brand library:
 - Original rings: b5fc84b0b3a84eb0bf6ec8e56a58f836
 
 The public PNG is byte-identical to the approved MMS banner and is served here for email clients without a platform session. Do not point emails at authenticated MMS download URLs.
+
+Transparent variants (2026-12-09): `resonance-email-transparent-light.png` has dark type for CISO/light layouts; `resonance-email-transparent-dark.png` has light type for CAIO/dark layouts. Both retain the original rings and Open Sans ExtraBold title with alpha transparency instead of a background fill.
